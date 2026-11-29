@@ -509,7 +509,7 @@
             "open_issues": 63,
             "owner": "lastbattle",
             "repo": "Harepacker-resurrected",
-            "stars": 680,
+            "stars": 681,
             "topics": [
               "editor",
               "file",
@@ -534,7 +534,7 @@
             "open_issues": 64,
             "owner": "Kagamia",
             "repo": "WzComparerR2",
-            "stars": 630,
+            "stars": 631,
             "topics": []
           },
           "first_seen": "2026-08-28T06:05:47.116Z"
@@ -626,7 +626,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:52:47.136Z",
+    "last_updated": "2026-11-29T03:01:05.691Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome MapleStory emulators, libraries and software",
