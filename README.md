@@ -58,7 +58,7 @@ A curated list of awesome MapleStory emulators, libraries and software.
 
 ### TMS (Taiwan)
 
-* [MapleStory-v113-Server-Eimulator](https://github.com/reanox/MapleStory-v113-Server-Eimulator) ⭐ 66 | 🐛 0 | 🌐 Java | 📅 2019-01-02 - MapleStory Eimulator for Taiwan
+* [MapleStory-v113-Server-Eimulator](https://github.com/reanox/MapleStory-v113-Server-Eimulator) ⭐ 67 | 🐛 0 | 🌐 Java | 📅 2019-01-02 - MapleStory Eimulator for Taiwan
 * [MapleStory-v120-Server-Simulator](https://github.com/reanox/MapleStory-v120-Server-Simulator) ⭐ 10 | 🐛 0 | 🌐 Java | 📅 2018-11-28
 * [MapleStoryV119](https://github.com/reanox/MapleStoryV119)
 
@@ -101,14 +101,14 @@ A curated list of awesome MapleStory emulators, libraries and software.
 ## Software
 
 * [Harepacker-resurrected](https://github.com/lastbattle/Harepacker-resurrected) ⭐ 682 | 🐛 63 | 🌐 C# | 📅 2026-11-09 - File/Level editor for MapleStory game files
-* [WzComparerR2](https://github.com/Kagamia/WzComparerR2) ⭐ 631 | 🐛 64 | 🌐 C# | 📅 2026-11-13 - Maplestory online Extractor
+* [WzComparerR2](https://github.com/Kagamia/WzComparerR2) ⭐ 632 | 🐛 64 | 🌐 C# | 📅 2026-11-13 - Maplestory online Extractor
 * [PharaohStroy](https://github.com/flwmxd/PharaohStroy) ⭐ 151 | 🐛 6 | 🌐 Lua | 📅 2020-09-25 - A maplestory IDE which can develop the multi-platform maplestory game
 * [MapleShark](https://github.com/diamondo25/MapleShark) ⭐ 123 | 🐛 8 | 🌐 C# | 📅 2020-07-05 - MapleShark is a MapleStory sniffer that works with SharpPcap. Sniff dem packetzz!
 * [HaSuite](https://github.com/hadeutscher/HaSuite) ⭐ 107 | 🐛 1 | 🌐 C# | 📅 2015-08-31 - A suite of MapleStory utilities
 
 ## Other Awesome Lists
 
-A curated list of awesome lists can be found at [awesome.re](https://github.com/sindresorhus/awesome#readme) ⭐ 545,022 | 🐛 103 | 📅 2026-09-02.
+A curated list of awesome lists can be found at [awesome.re](https://github.com/sindresorhus/awesome#readme) ⭐ 545,696 | 🐛 102 | 📅 2026-09-02.
 
 ## License
 
@@ -119,4 +119,4 @@ has waived all copyright and related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
